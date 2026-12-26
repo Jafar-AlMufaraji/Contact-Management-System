@@ -4,6 +4,18 @@ A Windows Forms address book built with C#, ADO.NET, and SQL Server. Add a conta
 
 ![Contact editor showing a fictional contact, country selector, and photo controls](docs/contact-editor.png)
 
+## Project overview
+
+This simple Windows Forms project demonstrates how to use [**ADO.NET**](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/) to connect to a SQL Server database, execute queries, and handle data efficiently. The same principles apply to other relational databases.
+
+The project focuses on writing optimized queries and performing common database operations. It also demonstrates how **3-tier architecture** helps organize larger applications by dividing responsibilities across three layers.
+
+- **Presentation Layer** — Displays contacts and collects user input.
+- **Business Layer** — Handles contact and country lookups and decides whether to add or update a contact.
+- **Data Access Layer** — Opens database connections and executes parameterized SQL queries.
+
+Separating these responsibilities makes code easier to reuse, helps applications scale, and supports security by keeping database access in one layer.
+
 ## Using the app
 
 - Choose **Add New Contact** to enter a name, email, phone number, date of birth, country, and address.
